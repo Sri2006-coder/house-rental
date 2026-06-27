@@ -1,0 +1,10 @@
+node_modules/
+.env
+uploads/
+*.log
+.expo/
+dist/
+web-build/
+*.zip
+rental/
+_owner_temp/
